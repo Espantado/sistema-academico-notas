@@ -1,6 +1,6 @@
 # Sistema Acadêmico de Notas (struct)
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Sistema acadêmico que cadastra até 100 alunos com **três notas** usando `struct`,
